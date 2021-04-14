@@ -1,6 +1,8 @@
 “In all the way, Math is elegant poetry of coherent ideas. It not only edifies us to add or subtract but also gives a ray of hope to discover the exact solution for every problem. The most powerful, beautiful and exquisite music is what creates a fervent mindset without any chaos.”
 Nine times out of ten, “Maths” certainly finds off-putting and hard-picked chore to countless elementary kids. Somewhat, they either bypass stiff mathematical problems or to some extent, they couldn’t easily get a hold of flurry logical statements & formulas. This is quite happening, because of lack of concentration on math problems or lack of fruitful understanding or lack of requisite drill. 
 
+> ![cartoon-math-elements-background_23-2148157890](https://user-images.githubusercontent.com/82501503/114698192-6dc29780-9d3c-11eb-91fe-74384d80047f.jpg)
+
 So, what about your child’s math learning? Does he/she have fecund upshots in Math or needs top-notch guidance right from scratch? Are they finding any kind of setback in solving the problem or easily resolve all statements within a minute? 
 
 Well, it goes without saying; there are scads of learners who generally call for unmatched assistance, specifically in the arena of Mathematics and to come up with the four-star ways, three magical ingredients is what all you need, namely, Motivation, Rewards and Purpose.
